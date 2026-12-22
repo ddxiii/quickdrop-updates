@@ -6,6 +6,20 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.4.0</title>
+      <pubDate>Tue, 22 Dec 2026 13:46:28 GMT</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Palette radiale en fer à cheval : secteurs, badges numérotés, libellé central, capture dans l&amp;#x27;ouverture (1.4.0, build 18)&lt;/li&gt;
+&lt;li&gt;Alerte quand le raccourci global ne peut pas s&amp;#x27;enregistrer (1.3.1, build 17)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 18. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.4.0-b18/QuickDrop-1.4.0-b18.zip" length="3363441" type="application/octet-stream" sparkle:edSignature="Run5EpkLonEW1XV4yQEXTMjCbybSs2fwweaFrxnJKsCcm6FkxXU3aSrm2FGNK7HviQUZpLxwyIpWVZ7afvLdBg==" />
+    </item>
+    <item>
       <title>QuickDrop 1.3.0</title>
       <pubDate>Tue, 22 Dec 2026 13:14:16 GMT</pubDate>
       <sparkle:version>16</sparkle:version>
