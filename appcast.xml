@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>QuickDrop</title>
+    <link>https://github.com/ddxiii/quickdrop-updates</link>
+    <description>Mises à jour de QuickDrop</description>
+    <language>fr</language>
+  </channel>
+</rss>
