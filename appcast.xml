@@ -6,6 +6,19 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.5.0</title>
+      <pubDate>Tue, 22 Dec 2026 19:52:42 GMT</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Déposer ailleurs que dans les favoris : dossiers récents, recherche Spotlight et « Autre dossier… » (1.5.0, build 19)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 19. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.5.0-b19/QuickDrop-1.5.0-b19.zip" length="3463518" type="application/octet-stream" sparkle:edSignature="aXMnVhEhrUHmYx4RkOUEcR4/GpbneGPNovM38H6Bmb9zIBCCeDJvrps0pgp9e7rEGMnV27a54tw0gS0qtSdKDQ==" />
+    </item>
+    <item>
       <title>QuickDrop 1.4.0</title>
       <pubDate>Tue, 22 Dec 2026 13:46:28 GMT</pubDate>
       <sparkle:version>18</sparkle:version>
