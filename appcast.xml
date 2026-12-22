@@ -5,5 +5,18 @@
     <link>https://github.com/ddxiii/quickdrop-updates</link>
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
+    <item>
+      <title>QuickDrop 1.3.0</title>
+      <pubDate>Tue, 22 Dec 2026 13:14:16 GMT</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Mises à jour automatiques Sparkle (1.3.0, build 16)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 16. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.3.0-b16/QuickDrop-1.3.0-b16.zip" length="3345236" type="application/octet-stream" sparkle:edSignature="b4LcRah7ijeIjZPLnmYOWcr5WIeT/wBz3Mw2dhSmwllmTkdSSW4iPxT0E7fHz+wzyKJ0SlXE07/0zjMc2cvrAA==" />
+    </item>
   </channel>
 </rss>
