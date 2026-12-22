@@ -6,6 +6,19 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.5.1</title>
+      <pubDate>Tue, 22 Dec 2026 20:02:27 GMT</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Info-bulles et aide contextuelle dans la palette (1.5.1, build 20)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 20. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.5.1-b20/QuickDrop-1.5.1-b20.zip" length="3482951" type="application/octet-stream" sparkle:edSignature="dG1PTs1ftfrCsu0Lhws+sodVUHlHRr5+CShPnLGq4YwyzQ2TC2EIUReFeXUH6lRV68FgixPOKhb8y5SHkhggCg==" />
+    </item>
+    <item>
       <title>QuickDrop 1.5.0</title>
       <pubDate>Tue, 22 Dec 2026 19:52:42 GMT</pubDate>
       <sparkle:version>19</sparkle:version>
