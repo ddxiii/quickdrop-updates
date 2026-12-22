@@ -6,6 +6,19 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.5.2</title>
+      <pubDate>Tue, 22 Dec 2026 20:09:24 GMT</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Survol fiable dans la palette non activante : l&amp;#x27;aide suit la souris même quand le Finder est au premier plan (1.5.2, build 21)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 21. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.5.2-b21/QuickDrop-1.5.2-b21.zip" length="3488281" type="application/octet-stream" sparkle:edSignature="dnMmwytZquK6Z3Zre6TCea2vrtt5SFyP/B4HLAjPf2u4IScQBbM/45I4fw5U22KnaenwHPFF8lGWjt7LwDOqBg==" />
+    </item>
+    <item>
       <title>QuickDrop 1.5.1</title>
       <pubDate>Tue, 22 Dec 2026 20:02:27 GMT</pubDate>
       <sparkle:version>20</sparkle:version>
