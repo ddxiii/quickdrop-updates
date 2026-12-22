@@ -6,6 +6,19 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.6.0</title>
+      <pubDate>Tue, 22 Dec 2026 20:38:21 GMT</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Anneau des sous-dossiers : rester sur un favori ouvre ses sous-dossiers, navigation niveau par niveau (1.6.0, build 23)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 23. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.6.0-b23/QuickDrop-1.6.0-b23.zip" length="3560817" type="application/octet-stream" sparkle:edSignature="9Lm1ClM5IYa+3Yz6cEKKTxBNaYStuaQH6PdHc+CUHHqGC+XT6kcCxWg92okQ/wpNH3FmeqRwvkXjjxemEg6ZCQ==" />
+    </item>
+    <item>
       <title>QuickDrop 1.5.3</title>
       <pubDate>Tue, 22 Dec 2026 20:18:34 GMT</pubDate>
       <sparkle:version>22</sparkle:version>
