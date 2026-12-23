@@ -6,6 +6,20 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.7.2</title>
+      <pubDate>Wed, 23 Dec 2026 12:39:46 GMT</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Inbox : « Ranger » déplace et retire de l&amp;#x27;Inbox, « Copier » copie et garde la capture, « Marquer traité » sans dossier ; Inbox en ⌃⌥⌘I (1.7.2, build 29)&lt;/li&gt;
+&lt;li&gt;Réglage Verre : Standard ou Transparent (variante claire d&amp;#x27;Apple pour le fer à cheval et l&amp;#x27;anneau) (1.7.2, build 29)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 29. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.7.2-b29/QuickDrop-1.7.2-b29.zip" length="3645775" type="application/octet-stream" sparkle:edSignature="QUseEV4u+4Am2feWlFy1DI/2nlfKLT6qF5Hv/1AaEDRxlNFfoiKhNCjuH9t0c9goAn8kA+CvdaDkoeDdRtsBBQ==" />
+    </item>
+    <item>
       <title>QuickDrop 1.7.1</title>
       <pubDate>Wed, 23 Dec 2026 12:12:43 GMT</pubDate>
       <sparkle:version>28</sparkle:version>
