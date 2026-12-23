@@ -6,6 +6,20 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.7.0</title>
+      <pubDate>Wed, 23 Dec 2026 11:55:04 GMT</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Version 1.7.0, build 26&lt;/li&gt;
+&lt;li&gt;Classement intelligent de l&amp;#x27;Inbox : sous-dossiers des favoris, Apple Intelligence sur l&amp;#x27;appareil, bouton « Ranger dans… » (1.7.0, build 25)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 27. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.7.0-b27/QuickDrop-1.7.0-b27.zip" length="3640927" type="application/octet-stream" sparkle:edSignature="+2qz3jQl/3pSeJeaIXbQcdfxiuaHNbIafiCS8DFz1dcnUv9xOvpqcGG+MZEnFOrauteJUN1bRgOa2ZzvS2o6Ag==" />
+    </item>
+    <item>
       <title>QuickDrop 1.6.3</title>
       <pubDate>Wed, 23 Dec 2026 11:50:23 GMT</pubDate>
       <sparkle:version>26</sparkle:version>
