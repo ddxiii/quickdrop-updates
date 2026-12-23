@@ -6,6 +6,19 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.7.1</title>
+      <pubDate>Wed, 23 Dec 2026 12:12:43 GMT</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Palette : verre Liquid Glass standard d&amp;#x27;Apple (regular, sans teinte, apparence du système, interactif) (1.7.1, build 28)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 28. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.7.1-b28/QuickDrop-1.7.1-b28.zip" length="3633703" type="application/octet-stream" sparkle:edSignature="SF/49fGDmMWxf0xi1oh/LMIU2c+XDU0/r8FPcOMJe/tIIt6BsOJQDulOLsbX+j+5lBjLzPzm0+h9GVBfMvRiDA==" />
+    </item>
+    <item>
       <title>QuickDrop 1.7.0</title>
       <pubDate>Wed, 23 Dec 2026 11:55:04 GMT</pubDate>
       <sparkle:version>27</sparkle:version>
