@@ -6,6 +6,19 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.6.3</title>
+      <pubDate>Wed, 23 Dec 2026 11:50:23 GMT</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.6.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Palette en verre fumé continu : un seul fer à cheval en verre, sélection pleine en couleur, apparence sombre (1.6.3, build 26)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 26. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.6.3-b26/QuickDrop-1.6.3-b26.zip" length="3594240" type="application/octet-stream" sparkle:edSignature="G4t1oc/tceKDhd3C3PRszfT2ctB+4VbP4VfzOzMEAV+EqRP/719Wffyg006EwsGTPYuRRgFyAaXvTZ5rhJa9Bw==" />
+    </item>
+    <item>
       <title>QuickDrop 1.6.2</title>
       <pubDate>Wed, 23 Dec 2026 11:41:15 GMT</pubDate>
       <sparkle:version>25</sparkle:version>
