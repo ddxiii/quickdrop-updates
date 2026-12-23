@@ -6,6 +6,19 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.6.2</title>
+      <pubDate>Wed, 23 Dec 2026 11:41:15 GMT</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Liquid Glass corrigé : icônes et textes au-dessus du verre, verre clair sur les secteurs, réglage pour désactiver l&amp;#x27;effet (1.6.2, build 25)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 25. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.6.2-b25/QuickDrop-1.6.2-b25.zip" length="3583871" type="application/octet-stream" sparkle:edSignature="KdXLe0jA9kGEtSHCOKtP/KodfjiQEZOu9Az0QodizQEfHuv1h6f+La6WULqIXoR3q/DLAdZkVJU2u/Cf4HI1Cw==" />
+    </item>
+    <item>
       <title>QuickDrop 1.6.1</title>
       <pubDate>Wed, 23 Dec 2026 11:19:27 GMT</pubDate>
       <sparkle:version>24</sparkle:version>
