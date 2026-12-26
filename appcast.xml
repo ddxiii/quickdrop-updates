@@ -6,6 +6,19 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.7.3</title>
+      <pubDate>Sat, 26 Dec 2026 19:33:48 GMT</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.7.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;2ᵉ couronne : clics (Retour, dossiers, Plus…) traités par le contrôleur d&amp;#x27;après la géométrie, verre de l&amp;#x27;anneau non interactif (1.7.3, build 30)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 30. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.7.3-b30/QuickDrop-1.7.3-b30.zip" length="3647060" type="application/octet-stream" sparkle:edSignature="5k8Ea/IsK9luX2dFte3ak/WBhXk9vsoXCpxzA2BI8cP32a0J0aH+U6x63zr3J54pd1+RRGtBD7FdNE3Dg6mCAA==" />
+    </item>
+    <item>
       <title>QuickDrop 1.7.2</title>
       <pubDate>Wed, 23 Dec 2026 12:39:46 GMT</pubDate>
       <sparkle:version>29</sparkle:version>
