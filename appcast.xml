@@ -6,6 +6,19 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.7.7</title>
+      <pubDate>Sun, 27 Dec 2026 12:59:20 GMT</pubDate>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>1.7.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;« Autre dossier… » : le sélecteur ne se cache plus au premier clic (hidesOnDeactivate désactivé) (1.7.7, build 34)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 34. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.7.7-b34/QuickDrop-1.7.7-b34.zip" length="3654105" type="application/octet-stream" sparkle:edSignature="tN84L/BEQwWgaa8JcYse7T02NwUPx34dxkq0IPVAeyCOToabjs4TccVLC4pKFNAD25uf8N4nakC7sTfboh1wBA==" />
+    </item>
+    <item>
       <title>QuickDrop 1.7.6</title>
       <pubDate>Sun, 27 Dec 2026 12:33:52 GMT</pubDate>
       <sparkle:version>33</sparkle:version>
