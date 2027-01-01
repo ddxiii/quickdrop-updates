@@ -6,6 +6,19 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.7.8</title>
+      <pubDate>Fri, 01 Jan 2027 14:40:21 GMT</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.7.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;2ᵉ couronne : après une ouverture automatique, le clic vise le dossier ouvert tant que la souris reste dans son secteur, et plus d&amp;#x27;ouverture en cascade (1.7.8, build 35)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 35. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.7.8-b35/QuickDrop-1.7.8-b35.zip" length="3654935" type="application/octet-stream" sparkle:edSignature="DHxLDu4hvMPPpjFXOnX3jZKTBxWoR9VAi5hOx0YxC293yJaOIjAYKH1iGDinWieIxQDsT/gjtAYvpde0giKACg==" />
+    </item>
+    <item>
       <title>QuickDrop 1.7.7</title>
       <pubDate>Sun, 27 Dec 2026 12:59:20 GMT</pubDate>
       <sparkle:version>34</sparkle:version>
