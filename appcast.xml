@@ -6,6 +6,19 @@
     <description>Mises à jour de QuickDrop</description>
     <language>fr</language>
     <item>
+      <title>QuickDrop 1.7.9</title>
+      <pubDate>Fri, 01 Jan 2027 17:13:27 GMT</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.7.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Changements :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;1er cercle : le clic sur un favori est traité par le contrôleur dès l&amp;#x27;appui, sans dépendre du geste SwiftUI (1.7.9, build 36)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 36. App signée Developer ID et notarisée par Apple : décompresser, glisser QuickDrop dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/quickdrop-updates/releases/download/v1.7.9-b36/QuickDrop-1.7.9-b36.zip" length="3656733" type="application/octet-stream" sparkle:edSignature="abQex6Cpb7AsLl8Sybmi4X36Z1sND06FTCWsa0N3JMvqaY47vrdpBQW6CZRblWQodxPaaPaU0qFo/FCoIctQBg==" />
+    </item>
+    <item>
       <title>QuickDrop 1.7.8</title>
       <pubDate>Fri, 01 Jan 2027 14:40:21 GMT</pubDate>
       <sparkle:version>35</sparkle:version>
